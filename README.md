@@ -45,6 +45,10 @@ Google AI Studio 有免費額度可供入門：
 - API 供應商若不允許瀏覽器跨來源請求，莊家會保持安靜，但牌局本身不受影響。
 - PNG 角色卡只讀取 `tEXt` 區塊中 key 為 `chara` 的酒館卡資料；未內嵌角色資料的普通圖片不能當角色卡匯入。
 
+## 街坊改版
+
+- [Cartes MCP 共桌版](https://github.com/wuguofish/cartes)（wuguofish）：一個人加最多七個 AI Agent（Codex、Claude Code）坐同一桌玩 21 點或十點半；要自己開主機，需要 Node.js。
+
 ## 授權
 
 本專案採用 [MIT License](LICENSE)（Copyright (c) 2026 Muxi / muxihana）。歡迎 fork、改桌布、換規則、加上你自己的角色玩法，再把好點子帶回來。
